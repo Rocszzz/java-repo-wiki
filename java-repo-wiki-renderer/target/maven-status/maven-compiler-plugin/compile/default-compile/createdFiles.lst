@@ -1,0 +1,3 @@
+com\rocs\javarepowiki\renderer\MarkdownRenderer.class
+com\rocs\javarepowiki\renderer\AgentsMdRenderer.class
+com\rocs\javarepowiki\renderer\FreemarkerConfigurationFactory.class

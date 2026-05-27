@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: simple-spring-demo
+  datasource:
+    url: jdbc:mysql://localhost:3306/demo
+    username: demo
+    password: demo-password
+security:
+  accessKey: demo-access-key
+  token: demo-token

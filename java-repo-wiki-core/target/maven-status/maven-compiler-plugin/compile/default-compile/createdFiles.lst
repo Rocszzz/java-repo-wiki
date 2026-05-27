@@ -1,0 +1,7 @@
+com\rocs\javarepowiki\core\model\ProjectKnowledgeModel.class
+com\rocs\javarepowiki\core\scanner\SensitiveKeyMasker.class
+com\rocs\javarepowiki\core\scanner\ProjectScanner.class
+com\rocs\javarepowiki\core\model\ScannedFileInfo.class
+com\rocs\javarepowiki\core\model\ApiEndpointInfo.class
+com\rocs\javarepowiki\core\model\ConfigurationEntryInfo.class
+com\rocs\javarepowiki\core\model\FileType.class
