@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki.iml" filepath="$PROJECT_DIR$/java-repo-wiki.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki-analyzer-mybatis/java-repo-wiki-analyzer-mybatis.iml" filepath="$PROJECT_DIR$/java-repo-wiki-analyzer-mybatis/java-repo-wiki-analyzer-mybatis.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki-analyzer-spring/java-repo-wiki-analyzer-spring.iml" filepath="$PROJECT_DIR$/java-repo-wiki-analyzer-spring/java-repo-wiki-analyzer-spring.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki-cli/java-repo-wiki-cli.iml" filepath="$PROJECT_DIR$/java-repo-wiki-cli/java-repo-wiki-cli.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki-core/java-repo-wiki-core.iml" filepath="$PROJECT_DIR$/java-repo-wiki-core/java-repo-wiki-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java-repo-wiki-renderer/java-repo-wiki-renderer.iml" filepath="$PROJECT_DIR$/java-repo-wiki-renderer/java-repo-wiki-renderer.iml" />
+    </modules>
+  </component>
+</project>
